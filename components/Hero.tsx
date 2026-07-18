@@ -31,6 +31,9 @@ export function Hero() {
           <a className="hero-hear" href="#work">
             ↓ Hear the work
           </a>
+          <a className="hero-hear" href="#beats">
+            Browse beats →
+          </a>
         </div>
       </div>
 
