@@ -31,12 +31,6 @@ export const ARTISTS: Artist[] = [
     // stat: { value: "…", label: "streams" },        // TODO: verify
   },
   {
-    name: "YSJ",
-    handle: "@ysj",
-    note: "Rhythm-forward cut from YSJ Meets Henry.",
-    embeds: [{ title: "2-3-4FIVE", kind: "track", id: "4t81Xs8FDZqEgfmQfAUoSH" }],
-  },
-  {
     name: "Arisascos",
     handle: "@arisascos",
     note: "Two from the catalogue — Jersey energy to slow burn.",
