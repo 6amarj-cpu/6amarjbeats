@@ -599,12 +599,20 @@ iframe {
   line-height: 1.02;
   letter-spacing: -0.03em;
   margin-bottom: 24px;
+  text-wrap: balance;
 }
 .final-sub {
-  max-width: 44ch;
+  max-width: 46ch;
   color: var(--ink-dim);
   font-size: 1.1rem;
-  margin-bottom: 36px;
+  margin: 0 auto 36px;
+  text-align: center;
+  text-wrap: balance;
+}
+/* the Reveal wrapper shrink-wraps under align-items:center — keep it full width
+   so centered children (paragraph, fine print) truly center */
+.final-inner > .reveal {
+  width: 100%;
 }
 .final-cta {
   font-size: 1.08rem;
